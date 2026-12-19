@@ -199,7 +199,7 @@ export default function Navbar() {
           >
             <div className="flex items-center gap-2.5">
               <Zap className="w-4 h-4 fill-amber-400" />
-              <span>Pro Subscription (₹799/mo)</span>
+              <span>Pro Subscription ($9/mo)</span>
             </div>
             <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded-md bg-amber-500 text-black">Upgrade</span>
           </Link>

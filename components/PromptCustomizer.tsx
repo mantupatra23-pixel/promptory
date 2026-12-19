@@ -473,7 +473,7 @@ export default function PromptCustomizer({
                     <span>Free Quota Exhausted (3/3 Used)</span>
                   </div>
                   <p className="text-[11px] text-slate-400 text-center max-w-sm mb-3 font-sans leading-normal">
-                    You have reached the 3 free prompt limit. Upgrade to Promptory Pro for ₹799/mo to unlock unlimited blueprints and export tools.
+                    You have reached the 3 free prompt limit. Upgrade to Promptory Pro for $9/mo to unlock unlimited blueprints and export tools.
                   </p>
                   <button
                     type="button"
@@ -481,7 +481,7 @@ export default function PromptCustomizer({
                     className="flex items-center gap-2 px-5 py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-black text-xs font-extrabold transition shadow-lg shadow-emerald-500/20 active:scale-95 cursor-pointer"
                   >
                     <Sparkles className="w-3.5 h-3.5 fill-black" />
-                    <span>Unlock Full Blueprint (₹799/mo)</span>
+                    <span>Unlock Full Blueprint ($9/mo)</span>
                   </button>
                 </div>
               </div>
@@ -497,7 +497,7 @@ export default function PromptCustomizer({
         <ProPaywall
           title={paywallTitle}
           description={paywallDesc}
-          price="₹799/mo"
+          price="$9/mo"
           onClose={() => setShowPaywall(false)}
         />
       )}

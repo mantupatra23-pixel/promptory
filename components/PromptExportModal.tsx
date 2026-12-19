@@ -266,7 +266,7 @@ print(response.choices[0].message.content)
                 className="mt-1 px-5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xs transition flex items-center gap-1.5 shadow-lg shadow-emerald-500/20"
               >
                 <Sparkles className="w-3.5 h-3.5 fill-black" />
-                <span>Unlock CLI Access (₹799/mo)</span>
+                <span>Unlock CLI Access ($9/mo)</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>

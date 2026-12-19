@@ -356,7 +356,7 @@ export default function GuidePage() {
                 href="/pricing"
                 className="px-6 py-3 rounded-xl bg-gray-900 hover:bg-gray-800 text-emerald-400 border border-emerald-500/30 font-semibold text-xs transition-colors"
               >
-                Unlock Pro Pass (₹799/mo)
+                Unlock Pro Pass ($9/mo)
               </Link>
             </div>
           </div>

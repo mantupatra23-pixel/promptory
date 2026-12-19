@@ -395,7 +395,7 @@ export default function PromptSimulator({ promptText }: Props) {
         <ProPaywall
           title={paywallTitle}
           description={paywallDesc}
-          price="₹799/mo"
+          price="$9/mo"
           onClose={() => setShowPaywall(false)}
         />
       )}

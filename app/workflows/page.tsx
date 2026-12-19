@@ -204,7 +204,7 @@ export default async function WorkflowsPage() {
               Unlock All Production Workflows & Blueprints
             </h3>
             <p className="text-xs sm:text-sm text-gray-400">
-              Get unrestricted access to every multi-step pipeline, anti-hallucination guardrail, and developer export for ₹799/month.
+              Get unrestricted access to every multi-step pipeline, anti-hallucination guardrail, and developer export for $9/month.
             </p>
           </div>
 
@@ -213,7 +213,7 @@ export default async function WorkflowsPage() {
               href="/pricing"
               className="px-6 py-3 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500 hover:bg-emerald-400 text-black shadow-lg shadow-emerald-500/20 transition-all"
             >
-              Get Pro Access (₹799/mo) &rarr;
+              Get Pro Access ($9/mo) &rarr;
             </Link>
             <Link
               href="/"

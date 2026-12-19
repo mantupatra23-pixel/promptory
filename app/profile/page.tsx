@@ -287,7 +287,7 @@ export default function ProfilePage() {
                         Founder Status
                       </span>
                       <h3 className="text-base font-bold text-white">Promptory VIP Founder Access</h3>
-                      <p className="text-xs text-slate-400 mt-0.5">₹0 Lifetime • All 10 Pipelines & Frontier Reasoning Unlocked</p>
+                      <p className="text-xs text-slate-400 mt-0.5">$0 Lifetime • All 10 Pipelines & Frontier Reasoning Unlocked</p>
                     </div>
                     <span className="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 text-xs font-bold w-fit">
                       <ShieldCheck className="w-3.5 h-3.5" /> Lifetime Active
@@ -300,7 +300,7 @@ export default function ProfilePage() {
                         Active Subscription
                       </span>
                       <h3 className="text-base font-bold text-white">Promptory Pro Developer</h3>
-                      <p className="text-xs text-slate-400 mt-0.5">₹799/mo • All Phases & Dual-Model Simulator Active</p>
+                      <p className="text-xs text-slate-400 mt-0.5">$9/mo • All Phases & Dual-Model Simulator Active</p>
                     </div>
                     <a
                       href="https://promptory.lemonsqueezy.com/billing"
@@ -321,7 +321,7 @@ export default function ProfilePage() {
                           Upgrade to unlock Phases 2-4 on all pipelines, dual-model comparison simulator, and .cursorrules IDE sync.
                         </p>
                       </div>
-                      <span className="text-xs font-mono text-slate-500">₹0/mo</span>
+                      <span className="text-xs font-mono text-slate-500">$0/mo</span>
                     </div>
 
                     <div className="pt-2">
@@ -332,7 +332,7 @@ export default function ProfilePage() {
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xs transition shadow-lg shadow-emerald-500/20"
                       >
                         <Sparkles className="w-3.5 h-3.5 fill-black" />
-                        <span>Upgrade to Pro (₹799/mo)</span>
+                        <span>Upgrade to Pro ($9/mo)</span>
                       </a>
                     </div>
                   </div>

@@ -444,7 +444,7 @@ export default function WorkflowDirectory({ initialWorkflows }: { initialWorkflo
                       href="/pricing"
                       className="px-6 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-amber-500 to-yellow-500 hover:opacity-95 text-black shadow-lg shadow-amber-500/20"
                     >
-                      ⚡ Unlock with Pro (₹799/mo)
+                      ⚡ Unlock with Pro ($9/mo)
                     </Link>
                     <button
                       type="button"

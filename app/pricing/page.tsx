@@ -119,7 +119,7 @@ export default function PricingPage() {
               </div>
 
               <div className="flex items-baseline gap-1">
-                <span className="text-4xl font-extrabold text-white">₹0</span>
+                <span className="text-4xl font-extrabold text-white">$0</span>
                 <span className="text-xs text-gray-400">/ forever</span>
               </div>
 
@@ -163,7 +163,7 @@ export default function PricingPage() {
             </Link>
           </div>
 
-          {/* Plan 2: Pro Developer (Monthly ₹799 Spotlight) */}
+          {/* Plan 2: Pro Developer (Monthly $9 Spotlight) */}
           <div className="relative bg-gradient-to-b from-[#0e1828] via-[#0a101b] to-[#070b12] border-2 border-emerald-500 rounded-3xl p-7 sm:p-9 flex flex-col justify-between space-y-8 shadow-2xl shadow-emerald-500/20 ring-1 ring-emerald-500/50">
             {/* Top Popular Badge */}
             <div className="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full text-[10px] font-extrabold bg-gradient-to-r from-emerald-400 to-cyan-400 text-black shadow-lg shadow-emerald-500/30 flex items-center gap-1 uppercase tracking-wider">
@@ -184,21 +184,21 @@ export default function PricingPage() {
                 </div>
               </div>
 
-              {/* Price Display: Clean Strikethrough with ₹799 */}
+              {/* Price Display: Clean Strikethrough with $9 */}
               <div className="space-y-1">
                 <div className="flex items-baseline gap-2">
                   <span className="text-gray-500 line-through text-lg font-bold">
-                    ₹1,499
+                    $17
                   </span>
                   <span className="text-4xl sm:text-5xl font-extrabold text-white">
-                    ₹799
+                    $9
                   </span>
                   <span className="text-xs text-gray-400">
                     / month
                   </span>
                 </div>
                 <p className="text-[11px] text-emerald-400 font-mono">
-                  ⚡ Less than ₹27/day. Pays for itself on day 1.
+                  ⚡ Just $0.30/day. Pays for itself on day 1.
                 </p>
               </div>
 
@@ -263,7 +263,7 @@ export default function PricingPage() {
                   className="w-full py-4 rounded-xl text-sm font-extrabold text-center bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-black shadow-xl shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 transform active:scale-[0.98] cursor-pointer"
                 >
                   <Sparkles className="w-4 h-4 fill-black" />
-                  <span>Upgrade to Pro Now (₹799/mo)</span>
+                  <span>Upgrade to Pro Now ($9/mo)</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
               )}
@@ -348,7 +348,7 @@ export default function PricingPage() {
                 <tr className="border-b border-gray-800 text-gray-400">
                   <th className="py-3 px-4 font-semibold">Capability</th>
                   <th className="py-3 px-4 font-semibold text-center">Community Free</th>
-                  <th className="py-3 px-4 font-semibold text-center text-emerald-400">Pro Developer (₹799)</th>
+                  <th className="py-3 px-4 font-semibold text-center text-emerald-400">Pro Developer ($9)</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-800/60 text-gray-300">

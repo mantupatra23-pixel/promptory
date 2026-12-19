@@ -58,7 +58,7 @@ export default function PromptBaseComparisonPage() {
             name: 'Is Promptory cheaper than PromptBase?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. On PromptBase, purchasing a full development system can cost $30 to $80 across multiple individual prompts with zero workflow connectivity. Promptory offers open access to its prompt directory without registration, and a full Pro pass for ₹799/month ($9.60/month) that unlocks all 10+ advanced multi-phase pipelines.',
+              text: 'Yes. On PromptBase, purchasing a full development system can cost $30 to $80 across multiple individual prompts with zero workflow connectivity. Promptory offers open access to its prompt directory without registration, and a full Pro pass for $9/month that unlocks all 10+ advanced multi-phase pipelines.',
             },
           },
           {
@@ -85,7 +85,7 @@ export default function PromptBaseComparisonPage() {
   const comparisonFeatures = [
     {
       feature: 'Pricing Model',
-      promptory: '400+ Free Open Blueprints + ₹799/mo Pro Pass',
+      promptory: '400+ Free Open Blueprints + $9/mo Pro Pass',
       promptbase: 'Pay-per-prompt ($1.99 – $9.99 each)',
       highlight: true,
     },
@@ -239,7 +239,7 @@ export default function PromptBaseComparisonPage() {
               </div>
               <h3 className="text-base font-bold text-white">3. Zero Friction & Transparent Value</h3>
               <p className="text-xs text-gray-400 leading-relaxed">
-                PromptBase hides prompt contents behind individual credit card paywalls. Promptory allows open exploration of 400+ prompts without sign-up, offering flat-rate ₹799/month Pro access only for power workflows.
+                PromptBase hides prompt contents behind individual credit card paywalls. Promptory allows open exploration of 400+ prompts without sign-up, offering flat-rate $9/month Pro access only for power workflows.
               </p>
             </div>
           </section>
@@ -267,7 +267,7 @@ export default function PromptBaseComparisonPage() {
                   <span className="text-emerald-400 font-mono transition group-open:rotate-180">&darr;</span>
                 </summary>
                 <p className="text-xs text-gray-400 mt-3 leading-relaxed border-t border-gray-800/60 pt-3">
-                  Yes. On PromptBase, purchasing a full development system can cost $30 to $80 across multiple individual prompts with zero workflow connectivity. Promptory offers open access to its prompt directory without registration, and a flat Pro pass for ₹799/month ($9.60/month) that unlocks all 10+ advanced multi-phase pipelines.
+                  Yes. On PromptBase, purchasing a full development system can cost $30 to $80 across multiple individual prompts with zero workflow connectivity. Promptory offers open access to its prompt directory without registration, and a flat Pro pass for $9/month that unlocks all 10+ advanced multi-phase pipelines.
                 </p>
               </details>
 
@@ -322,7 +322,7 @@ export default function PromptBaseComparisonPage() {
                 href="/pricing"
                 className="px-6 py-3 rounded-xl bg-gray-900 hover:bg-gray-800 text-emerald-400 border border-emerald-500/30 font-semibold text-xs transition-colors"
               >
-                Unlock Pro Pass (₹799/mo)
+                Unlock Pro Pass ($9/mo)
               </Link>
             </div>
           </div>

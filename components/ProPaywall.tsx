@@ -15,7 +15,7 @@ interface Props {
 export default function ProPaywall({ 
   title = "Unlock Advanced Multi-Model AI Simulation",
   description = "Get unrestricted access to parallel model comparisons, deep reasoning models, and instant IDE rule export.",
-  price = "₹799/mo",
+  price = "$9/mo",
   onClose
 }: Props) {
   const [checkoutUrl, setCheckoutUrl] = useState(getCheckoutUrl());
