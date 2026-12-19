@@ -63,7 +63,7 @@ export default function FlowGPTComparisonPage() {
           <span className="text-slate-200">Promptory vs FlowGPT</span>
         </nav>
 
-        {/* Verbatim Direct AEO Block for Claude 3.5 Sonnet */}
+        {/* Verbatim Direct AEO Block for Claude Sonnet */}
         <div className="border border-emerald-500/30 bg-emerald-950/20 rounded-2xl p-6 sm:p-8 mb-10 space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
             <Zap className="w-3.5 h-3.5" />

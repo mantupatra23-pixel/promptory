@@ -14,10 +14,10 @@ export default function HomeInternalLinks() {
   ];
 
   const modelLinks = [
-    { name: 'Claude 3.5 Sonnet Workflows', href: '/models/claude' },
+    { name: 'Claude Sonnet Workflows', href: '/models/claude' },
     { name: 'DeepSeek-R1 System Prompts', href: '/models/deepseek' },
-    { name: 'OpenAI GPT-4o Prompts', href: '/models/chatgpt' },
-    { name: 'Google Gemini 1.5 Pro Prompts', href: '/models/gemini' },
+    { name: 'OpenAI OpenAI GPT Prompts', href: '/models/chatgpt' },
+    { name: 'Google Gemini Pro Prompts', href: '/models/gemini' },
   ];
 
   const roleLinks = [

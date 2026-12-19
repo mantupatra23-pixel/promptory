@@ -373,7 +373,7 @@ export default async function TaskDetailPage({ params, searchParams }: PageProps
                 Cross-Engine Execution Nuances
               </h3>
               <p className="text-slate-400">
-                For {task.name.toLowerCase()} workflows, <strong>Claude 3.5 Sonnet</strong> delivers the highest syntactic accuracy with minimal tokens, while <strong>DeepSeek-R1</strong> excels at recursive verification and structural validation. Use <strong>ChatGPT-4o</strong> when immediate high-speed generation across varied contexts is required.
+                For {task.name.toLowerCase()} workflows, <strong>Claude Sonnet</strong> delivers the highest syntactic accuracy with minimal tokens, while <strong>DeepSeek-R1</strong> excels at recursive verification and structural validation. Use <strong>ChatGPT</strong> when immediate high-speed generation across varied contexts is required.
               </p>
             </div>
           </div>

@@ -244,7 +244,7 @@ CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_orders_recent_active
         {/* CTA Section */}
         <footer className="mt-12 p-8 rounded-2xl bg-gradient-to-r from-purple-950/40 via-slate-900 to-emerald-950/20 border border-purple-500/30 text-center space-y-4">
           <h2 className="text-2xl font-bold text-white">
-            Access 400+ Production Prompts &amp; Workflows
+            Access 300+ Production Prompts &amp; Workflows
           </h2>
           <p className="text-slate-400 max-w-xl mx-auto text-sm">
             Explore battle-tested system prompts for database profiling, code review automation, and agent architectures in the{' '}

@@ -15,7 +15,7 @@ import {
   Zap 
 } from 'lucide-react';
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 interface Props {
   params: {
@@ -35,15 +35,15 @@ interface ModelMeta {
 
 const MODEL_INFO: Record<string, ModelMeta> = {
   chatgpt: {
-    name: 'OpenAI ChatGPT (GPT-4o)',
-    badge: 'GPT-4o / Reasoning',
+    name: 'OpenAI ChatGPT (OpenAI GPT)',
+    badge: 'OpenAI GPT / Reasoning',
     contextWindow: '128k Tokens',
-    desc: 'Battle-tested system prompts and instructions optimized for OpenAI GPT-4o, reasoning models, and production API agents. Enforces strict Markdown hierarchies and deterministic parameter mapping.',
+    desc: 'Battle-tested system prompts and instructions optimized for OpenAI OpenAI GPT, reasoning models, and production API agents. Enforces strict Markdown hierarchies and deterministic parameter mapping.',
     highlights: 'Zero-preamble execution, hierarchical role framing, JSON/Markdown output formatting',
     guidelines: [
       {
         title: 'Hierarchical System Directives',
-        desc: 'GPT-4o excels when given an explicit role hierarchy followed by negative constraints (e.g., "Do not include conversational preamble or apologies").',
+        desc: 'OpenAI GPT excels when given an explicit role hierarchy followed by negative constraints (e.g., "Do not include conversational preamble or apologies").',
       },
       {
         title: 'Structured Output Constraints',
@@ -52,7 +52,7 @@ const MODEL_INFO: Record<string, ModelMeta> = {
     ],
     faqs: [
       {
-        q: 'How do I optimize system prompts for ChatGPT-4o?',
+        q: 'How do I optimize system prompts for ChatGPT?',
         a: 'Structure your prompt with distinct sections: System Persona, Context Variables, Operational Constraints, and Output Format. This ensures maximum attention weighting across long contexts.',
       },
       {
@@ -63,9 +63,9 @@ const MODEL_INFO: Record<string, ModelMeta> = {
   },
   claude: {
     name: 'Anthropic Claude (3.5 Sonnet & Opus)',
-    badge: 'Claude 3.5 Sonnet',
+    badge: 'Claude Sonnet',
     contextWindow: '200k Tokens',
-    desc: 'Deep reasoning, architectural analysis, and production coding prompts fine-tuned for Anthropic Claude 3.5 Sonnet and Opus. Features XML delimiter tagging for zero context drift.',
+    desc: 'Deep reasoning, architectural analysis, and production coding prompts fine-tuned for Anthropic Claude Sonnet and Opus. Features XML delimiter tagging for zero context drift.',
     highlights: 'XML delimiter parsing, complex code synthesis, zero-hallucination research briefs',
     guidelines: [
       {
@@ -79,7 +79,7 @@ const MODEL_INFO: Record<string, ModelMeta> = {
     ],
     faqs: [
       {
-        q: 'Why does Claude 3.5 Sonnet require XML tags?',
+        q: 'Why does Claude Sonnet require XML tags?',
         a: 'Anthropic models are pre-trained on structured XML delimiters, allowing them to separate prompt directives from injected user variables with 99%+ isolation accuracy.',
       },
       {
@@ -116,10 +116,10 @@ const MODEL_INFO: Record<string, ModelMeta> = {
     ],
   },
   gemini: {
-    name: 'Google Gemini 1.5 Pro',
-    badge: 'Gemini 1.5 Pro (2M Context)',
+    name: 'Google Gemini Pro',
+    badge: 'Gemini Pro (2M Context)',
     contextWindow: '1M–2M Tokens',
-    desc: 'Massive context window prompts and multi-modal pipeline templates for Google Gemini 1.5 Pro & Flash. Built for full-codebase ingestion and cross-repository audit workflows.',
+    desc: 'Massive context window prompts and multi-modal pipeline templates for Google Gemini Pro & Flash. Built for full-codebase ingestion and cross-repository audit workflows.',
     highlights: 'Full-repository ingestion, multi-modal audits, cross-document timeline synthesis',
     guidelines: [
       {
@@ -133,8 +133,8 @@ const MODEL_INFO: Record<string, ModelMeta> = {
     ],
     faqs: [
       {
-        q: 'What is the primary advantage of Gemini 1.5 Pro prompts?',
-        a: 'Gemini 1.5 Pro can ingest entire application codebases or multiple technical manuals in a single prompt without chunking or vector loss.',
+        q: 'What is the primary advantage of Gemini Pro prompts?',
+        a: 'Gemini Pro can ingest entire application codebases or multiple technical manuals in a single prompt without chunking or vector loss.',
       },
       {
         q: 'Can I use these prompts with Gemini Flash?',

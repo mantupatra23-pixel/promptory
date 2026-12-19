@@ -64,7 +64,7 @@ export default function PromptGuideAndFAQ({
     },
     {
       q: `Can I use this prompt with other AI models besides ${modelName}?`,
-      a: `Yes. While specifically tuned for ${modelName}, this prompt follows universal prompt engineering standards (role framing, clear constraints, few-shot conditioning) and works seamlessly with ChatGPT, Claude 3.5 Sonnet, Google Gemini, and DeepSeek-R1.`,
+      a: `Yes. While specifically tuned for ${modelName}, this prompt follows universal prompt engineering standards (role framing, clear constraints, few-shot conditioning) and works seamlessly with ChatGPT, Claude Sonnet, Google Gemini, and DeepSeek-R1.`,
     },
     {
       q: variables.length > 0

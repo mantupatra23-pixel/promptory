@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s | Promptory',
   },
   description:
-    'Curated AI prompts and workflow templates built for engineers, marketers, founders and operators across Claude 3.5, DeepSeek-R1, and ChatGPT.',
+    'Curated AI prompts and workflow templates built for engineers, marketers, founders and operators across Claude, DeepSeek-R1, and ChatGPT.',
   icons: {
     icon: '/favicon.ico',
     apple: '/apple-touch-icon.png',

@@ -14,7 +14,7 @@ import {
   ArrowRight 
 } from 'lucide-react';
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 interface Props {
   params: {
@@ -77,7 +77,7 @@ const ROLE_INFO: Record<string, RoleMeta> = {
       },
       {
         q: 'Which LLMs work best for marketing copy?',
-        a: 'ChatGPT-4o is excellent for fast hook iteration, while Claude 3.5 Sonnet excels at nuanced brand voice and storytelling.',
+        a: 'ChatGPT is excellent for fast hook iteration, while Claude Sonnet excels at nuanced brand voice and storytelling.',
       },
     ],
   },

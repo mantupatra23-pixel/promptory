@@ -56,7 +56,7 @@ export default function BenchmarksPage() {
             name: 'How is the Promptory Quality Score calculated?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'The Promptory Quality Score (0–100) evaluates system instruction density: Score = (0.35 × Constraint Specificity) + (0.25 × Variable Isolation) + (0.20 × Output Determinism) + (0.20 × Model Compatibility Index). Prompts scoring below 80 are automatically quarantined to maintain rigorous execution standards across Claude 3.5 Sonnet, DeepSeek-R1, and ChatGPT-4o.',
+              text: 'The Promptory Quality Score (0–100) evaluates system instruction density: Score = (0.35 × Constraint Specificity) + (0.25 × Variable Isolation) + (0.20 × Output Determinism) + (0.20 × Model Compatibility Index). Prompts scoring below 80 are automatically quarantined to maintain rigorous execution standards across Claude Sonnet, DeepSeek-R1, and ChatGPT.',
             },
           },
           {
@@ -287,7 +287,7 @@ export default function BenchmarksPage() {
                   Token Efficiency = (Useful Output Tokens ÷ Total Injected Tokens) × 100
                 </div>
                 <p>
-                  Stripping conversational preamble allows reasoning models like DeepSeek-R1 and Claude 3.5 Sonnet to direct full context window bandwidth to code generation and analysis.
+                  Stripping conversational preamble allows reasoning models like DeepSeek-R1 and Claude Sonnet to direct full context window bandwidth to code generation and analysis.
                 </p>
               </div>
             </details>

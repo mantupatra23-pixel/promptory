@@ -284,7 +284,7 @@ export async function updateProfileAction(
               href="/directory"
               className="inline-flex items-center px-6 py-3 rounded-xl font-semibold text-slate-200 bg-slate-800 hover:bg-slate-700 transition-colors border border-slate-700 text-sm"
             >
-              Browse 400+ Prompts
+              Browse 300+ Prompts
             </Link>
           </div>
         </footer>

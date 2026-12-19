@@ -311,7 +311,7 @@ MANDATORY EXECUTION DIRECTIVES:
         {/* CTA Footer */}
         <footer className="mt-12 p-8 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-slate-900 to-emerald-950/20 border border-emerald-500/30 text-center space-y-4">
           <h2 className="text-2xl font-bold text-white">
-            Explore 400+ Verified Developer System Prompts
+            Explore 300+ Verified Developer System Prompts
           </h2>
           <p className="text-slate-400 max-w-xl mx-auto text-sm">
             Access battle-tested prompts for Next.js, LangGraph agents, Rust performance tuning, and automated code reviews.

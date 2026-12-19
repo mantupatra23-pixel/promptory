@@ -68,7 +68,7 @@ export default function Footer() {
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
                 <Link href="/models/claude" className="hover:text-emerald-400 transition">
-                  Claude 3.5 Sonnet
+                  Claude Sonnet
                 </Link>
               </li>
               <li>
@@ -78,7 +78,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/models/chatgpt" className="hover:text-emerald-400 transition">
-                  ChatGPT-4o Prompts
+                  ChatGPT Prompts
                 </Link>
               </li>
               <li>

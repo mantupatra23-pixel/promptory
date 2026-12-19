@@ -3,8 +3,7 @@ import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
 import WorkflowDirectory from './WorkflowDirectory';
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 3600;
 
 export const metadata = {
   title: 'Multi-Step AI Workflows & Chained Pipelines | Promptory',
@@ -150,7 +149,7 @@ export default async function WorkflowsPage() {
               </div>
               <h4 className="text-sm font-bold text-white">Multi-Model Interoperability</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
-                Use Claude 3.5 Sonnet for deep architectural reasoning in Phase 1, and DeepSeek R1 for aggressive code vulnerability auditing in Phase 3.
+                Use Claude Sonnet for deep architectural reasoning in Phase 1, and DeepSeek R1 for aggressive code vulnerability auditing in Phase 3.
               </p>
             </div>
           </div>

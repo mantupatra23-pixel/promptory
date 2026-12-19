@@ -132,7 +132,7 @@ export default function BestAiPromptsPage() {
             <li><strong>Relevance:</strong> Does the prompt target your exact framework major version (e.g., Next.js 15 App Router vs Next.js 13 Pages Router)?</li>
             <li><strong>Specificity:</strong> Are there explicit negative constraints (e.g., &quot;Do NOT use any deprecated auth-helpers&quot;)?</li>
             <li><strong>Reusability:</strong> Can parameters be injected dynamically using clean template placeholders?</li>
-            <li><strong>Model Alignment:</strong> Is the prompt tailored for reasoning models (DeepSeek-R1, OpenAI o1) or high-context tool callers (Claude 3.5 Sonnet)?</li>
+            <li><strong>Model Alignment:</strong> Is the prompt tailored for reasoning models (DeepSeek-R1, OpenAI o1) or high-context tool callers (Claude Sonnet)?</li>
           </ul>
 
           <div className="p-4 rounded-lg bg-emerald-950/20 border border-emerald-800/40 mt-4">
@@ -240,7 +240,7 @@ EXECUTION PROTOCOL:
           <ul className="list-disc pl-6 space-y-2 text-slate-300">
             <li><strong>Benchmarked Quality Scores:</strong> Every prompt is scored from 0 to 100 based on negative constraint enforcement and context efficiency.</li>
             <li><strong>1-Click Variable Customization:</strong> Visually remix prompt variables before copying into your terminal or IDE.</li>
-            <li><strong>Multi-Model Deployment:</strong> Target Claude 3.5 Sonnet, DeepSeek-R1, and GPT-4o with single-click launcher links.</li>
+            <li><strong>Multi-Model Deployment:</strong> Target Claude Sonnet, DeepSeek-R1, and OpenAI GPT with single-click launcher links.</li>
           </ul>
         </section>
 
@@ -294,7 +294,7 @@ EXECUTION PROTOCOL:
             <div className="p-4 rounded-lg bg-slate-900/50 border border-slate-800">
               <h3 className="font-semibold text-white">What are the cost implications of high-token system prompts?</h3>
               <p className="text-sm text-slate-400 mt-1">
-                Concise prompts that strip conversational pleasantries reduce context window overhead by 30% to 50%, resulting in lower API bills across Claude 3.5 Sonnet and DeepSeek-R1.
+                Concise prompts that strip conversational pleasantries reduce context window overhead by 30% to 50%, resulting in lower API bills across Claude Sonnet and DeepSeek-R1.
               </p>
             </div>
           </div>
@@ -306,7 +306,7 @@ EXECUTION PROTOCOL:
             Level Up Your AI Engineering Workflow
           </h2>
           <p className="text-slate-400 max-w-xl mx-auto text-sm">
-            Access over 400+ tested system prompt templates, Next.js 15 Cursor rules, and autonomous agent contracts inside Promptory.
+            Access over 300+ tested system prompt templates, Next.js 15 Cursor rules, and autonomous agent contracts inside Promptory.
           </p>
           <div className="pt-2">
             <Link

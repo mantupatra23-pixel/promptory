@@ -19,14 +19,14 @@ interface DirectoryPageProps {
 export const metadata: Metadata = {
   title: 'AI Prompts Directory — Production System Prompts | Promptory',
   description:
-    'Search, filter, and launch 300+ deterministic AI system prompts across ChatGPT, Claude 3.5, DeepSeek-R1, and Gemini Pro.',
+    'Search, filter, and launch 300+ deterministic AI system prompts across ChatGPT, Claude, DeepSeek-R1, and Gemini Pro.',
   alternates: {
     canonical: 'https://www.promptory.xyz/directory',
   },
   openGraph: {
     title: 'AI Prompts Directory | Promptory',
     description:
-      'Search, filter, and launch 300+ deterministic AI system prompts across ChatGPT, Claude 3.5, DeepSeek-R1, and Gemini Pro.',
+      'Search, filter, and launch 300+ deterministic AI system prompts across ChatGPT, Claude, DeepSeek-R1, and Gemini Pro.',
     url: 'https://www.promptory.xyz/directory',
     siteName: 'Promptory',
     type: 'website',

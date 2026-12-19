@@ -29,7 +29,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Promptory — Curated AI Prompts & Workflow Templates',
   description:
-    'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude 3.5, DeepSeek-R1, ChatGPT-4o, and Gemini.',
+    'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude, DeepSeek-R1, ChatGPT, and Gemini.',
   alternates: {
     canonical: 'https://www.promptory.xyz',
   },
@@ -132,10 +132,10 @@ export default async function HomePage() {
   }));
 
   const modelsList = dbModels.length > 0 ? dbModels : [
-    { id: '1', name: 'ChatGPT', slug: 'chatgpt', description: 'OpenAI GPT-4o & reasoning models' },
-    { id: '2', name: 'Claude', slug: 'claude', description: 'Anthropic Claude 3.5 Sonnet & Opus for coding' },
+    { id: '1', name: 'ChatGPT', slug: 'chatgpt', description: 'OpenAI OpenAI GPT & reasoning models' },
+    { id: '2', name: 'Claude', slug: 'claude', description: 'Anthropic Claude Sonnet & Opus for coding' },
     { id: '3', name: 'DeepSeek', slug: 'deepseek', description: 'DeepSeek-R1 & V3 reasoning models' },
-    { id: '4', name: 'Gemini', slug: 'gemini', description: 'Google Gemini 1.5 Pro with large context' },
+    { id: '4', name: 'Gemini', slug: 'gemini', description: 'Google Gemini Pro with large context' },
     { id: '5', name: 'Midjourney', slug: 'midjourney', description: 'Hyper-realistic AI image generation' },
     { id: '6', name: 'Perplexity', slug: 'perplexity', description: 'AI search engine for deep online research' },
   ];
@@ -157,7 +157,7 @@ export default async function HomePage() {
     '@type': 'WebSite',
     name: 'Promptory',
     url: 'https://www.promptory.xyz',
-    description: 'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude 3.5, DeepSeek-R1, ChatGPT-4o, and Gemini.',
+    description: 'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude, DeepSeek-R1, ChatGPT, and Gemini.',
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://www.promptory.xyz/directory?q={search_term_string}',
@@ -174,7 +174,7 @@ export default async function HomePage() {
         name: 'What is Promptory and what makes it different from other prompt directories?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude 3.5, DeepSeek-R1, ChatGPT-4o, and Gemini. Unlike generic directories, every template provides isolated variables, execution steps, and task-specific parameters.'
+          text: 'Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude, DeepSeek-R1, ChatGPT, and Gemini. Unlike generic directories, every template provides isolated variables, execution steps, and task-specific parameters.'
         }
       },
       {
@@ -211,7 +211,7 @@ export default async function HomePage() {
 
           {/* Canonical AEO Direct Answer Block for AI Engine Citations */}
           <p className="text-slate-300 text-sm sm:text-base max-w-3xl mx-auto mb-8 leading-relaxed">
-            Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude 3.5, DeepSeek-R1, ChatGPT-4o, and Gemini.
+            Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude, DeepSeek-R1, ChatGPT, and Gemini.
           </p>
 
           <HeroSearch />
@@ -391,7 +391,7 @@ export default async function HomePage() {
             <div className="p-5 rounded-2xl bg-[#161B22] border border-[#30363D] space-y-2">
               <h3 className="text-sm font-bold text-white">What is Promptory?</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude 3.5, DeepSeek-R1, ChatGPT-4o, and Gemini.
+                Promptory is an open AI prompt engineering directory and workflow library for developers, marketers, and technical founders. It delivers tested system prompt templates with interactive parameter customization, zero registration friction, and instant 1-click execution across Claude, DeepSeek-R1, ChatGPT, and Gemini.
               </p>
             </div>
 

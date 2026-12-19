@@ -19,7 +19,7 @@ import {
   CheckSquare
 } from 'lucide-react';
 
-export const revalidate = 60;
+export const revalidate = 86400;
 
 interface Props {
   params: {
@@ -261,7 +261,7 @@ export default async function PromptDetailPage({ params }: Props) {
               <ul className="list-disc pl-5 space-y-1.5 text-slate-400">
                 <li><strong>Zero Hallucination Tolerance:</strong> The model is constrained to explicitly flag missing variables rather than guessing arbitrary facts.</li>
                 <li><strong>Context Window Efficiency:</strong> By stripping repetitive instructions, 100% of the active token budget is allocated to substantive analysis for {prompt.task.name}.</li>
-                <li><strong>Reproducible Output Determinism:</strong> Yields identical structured deliverables across Claude 3.5 Sonnet, DeepSeek-R1, and GPT-4o environments.</li>
+                <li><strong>Reproducible Output Determinism:</strong> Yields identical structured deliverables across Claude Sonnet, DeepSeek-R1, and OpenAI GPT environments.</li>
               </ul>
             </div>
           </div>
@@ -275,7 +275,7 @@ export default async function PromptDetailPage({ params }: Props) {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
             <div className="p-3.5 rounded-xl bg-[#0D1117] border border-[#30363D]/80 space-y-1.5">
-              <div className="font-semibold text-emerald-400">Claude 3.5 Sonnet</div>
+              <div className="font-semibold text-emerald-400">Claude Sonnet</div>
               <p className="text-slate-400 leading-relaxed">
                 Applies strict semantic constraint adherence with deep variable isolation, perfect for intricate code and architectural briefs.
               </p>
@@ -287,7 +287,7 @@ export default async function PromptDetailPage({ params }: Props) {
               </p>
             </div>
             <div className="p-3.5 rounded-xl bg-[#0D1117] border border-[#30363D]/80 space-y-1.5">
-              <div className="font-semibold text-emerald-400">OpenAI ChatGPT-4o</div>
+              <div className="font-semibold text-emerald-400">OpenAI GPT</div>
               <p className="text-slate-400 leading-relaxed">
                 Delivers high token throughput with rapid markdown table formatting and deterministic instruction execution.
               </p>

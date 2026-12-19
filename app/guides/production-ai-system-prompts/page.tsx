@@ -120,7 +120,7 @@ export default function GuidePage() {
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs text-gray-500 font-mono">
               <span>Published by Promptory Research</span>
               <span>•</span>
-              <span>Verified for Claude 3.5 & DeepSeek-R1</span>
+              <span>Verified for Claude & DeepSeek-R1</span>
             </div>
           </header>
 
@@ -335,7 +335,7 @@ export default function GuidePage() {
                 Eliminate Prompt Trial-and-Error in Your Team
               </h3>
               <p className="text-xs sm:text-sm text-gray-400">
-                Explore 400+ tested prompt blueprints and launch 10+ multi-step sequential pipelines in our interactive workbench.
+                Explore 300+ tested prompt blueprints and launch 10+ multi-step sequential pipelines in our interactive workbench.
               </p>
             </div>
 
@@ -350,7 +350,7 @@ export default function GuidePage() {
                 href="/directory"
                 className="px-6 py-3 rounded-xl bg-[#0c1017] hover:bg-gray-800 text-white border border-gray-700 font-semibold text-xs transition-colors"
               >
-                Browse 400+ Blueprints
+                Browse 300+ Blueprints
               </Link>
               <Link
                 href="/pricing"
